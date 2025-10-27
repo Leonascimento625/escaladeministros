@@ -1,0 +1,5 @@
+{
+  "name": "Escala de Ministros",
+  "description": "An application for church ministers to manage their monthly availability and for administrators to assign ministerial roles. It features an interactive calendar, role assignments, and a month validation system to streamline scheduling.",
+  "requestFramePermissions": []
+}
